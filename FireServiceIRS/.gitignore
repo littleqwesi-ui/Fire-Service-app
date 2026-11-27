@@ -1,0 +1,11 @@
+# Build output
+out/
+bin/
+
+# Reports and officer accounts created when the app runs
+data/
+
+# Personal IDE files
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store
